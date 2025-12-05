@@ -70,7 +70,7 @@ VITE_BACKEND_URL= your_backend_url_with_same_port
 ```bash
 npm run dev
 ```
-Frontend will run at httplocalhost5173
+Frontend will run at http:localhost:5173
 
 ---
 
