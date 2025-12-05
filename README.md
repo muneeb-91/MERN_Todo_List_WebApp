@@ -1,4 +1,5 @@
 # Project Title  
+### Todo List Webapp
 
 A full-stack MERN simple application that is used to manage daily tasks. 
 This project is divided into two folders `frontend` (React) and `backend` (Express + Node.js).  
